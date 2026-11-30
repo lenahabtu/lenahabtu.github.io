@@ -4,9 +4,9 @@ title: public writing
 permalink: /publicwriting/
 ---
 
-Shaanan Cohney, Sarah Scheffler, Madelyne Xiao and **Lena Habtu**. Submission to the Education and
+Shaanan Cohney, Sarah Scheffler, Madelyne Xiao and **Lena Habtu**. [Submission to the Education and
 Workforce Committee: Inquiry into the harm young New Zealanders encounter online, and the roles that
-Government, business, and society should play in addressing those harms. New Zealand Parliament,
+Government, business, and society should play in addressing those harms.] (https://www3.parliament.nz/resource/en-NZ/54SCEDUW_EVI_8611cb90-f850-4b63-6bf5-08dda3e61931_EDUW6408/77f23f68e6861bb2b9381e7bd9f021319bb61e9f) New Zealand Parliament,
 Education and Workforce Committee, 2025.
 
 Madelyne Xiao, **Lena Habtu**, Shaanan Cohney, Sarah Scheffler, Jonathan Mayer. Real-World Adversarial
