@@ -1,6 +1,8 @@
-layout	page
-title	other tidbits
-permalink	/othertidbits/
+---
+layout:	page
+title:	other tidbits
+permalink:	/othertidbits/
+---
 
 I spent a lovely summer in Durban, South Africa researching conflict dynamics in the Red Sea region at the African Centre for the Constructive Resolution of Disputes
 
