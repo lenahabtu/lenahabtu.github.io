@@ -8,7 +8,7 @@ Madelyne Xiao, **Lena Habtu**, Shaanan Cohney, Sarah Scheffler, Jonathan Mayer. 
 Evaluation of Biometric Age Assurance Services. Conditionally accepted at USENIX Security 2027.
 
 Surveillance Technology Oversight Project. The Middleman: Private Tech and Public Surveillance in New
-Orleans. Forthcoming, 2026.
+Orleans. Forthcoming.
 
 Shaanan Cohney, Sarah Scheffler, Madelyne Xiao and **Lena Habtu**. [Submission to the Education and
 Workforce Committee: Inquiry into the harm young New Zealanders encounter online, and the roles that
