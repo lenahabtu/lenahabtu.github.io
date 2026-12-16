@@ -5,7 +5,7 @@ permalink: /publicwriting/
 ---
 
 Madelyne Xiao, **Lena Habtu**, Shaanan Cohney, Sarah Scheffler, Jonathan Mayer. Real-World Adversarial
-Evaluation of Biometric Age Assurance Services. Under review at USENIX Security 2027.
+Evaluation of Biometric Age Assurance Services. Conditionally accepted at USENIX Security 2027.
 
 Surveillance Technology Oversight Project. The Middleman: Private Tech and Public Surveillance in New
 Orleans. Forthcoming, 2026.
